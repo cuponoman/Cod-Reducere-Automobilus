@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cod promotional Automobilus](https://cuponoman.ro/magazin/automobilus), [cod reducere Automobilus](https://cuponoman.ro/magazin/automobilus), [voucher Automobilus](https://cuponoman.ro/magazin/automobilus), [cupon Automobilus](https://cuponoman.ro/magazin/automobilus) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/automobilus](https://cuponoman.ro/magazin/automobilus)...
