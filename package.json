@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-automobilus",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Automobilus",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "automobilus",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-automobilus.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/automobilus"
+}
